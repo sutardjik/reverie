@@ -1,26 +1,3 @@
-@font-face {
-    font-family: LZR;
-    src: url(./fonts/Louize-Regular.otf);
-}
-
-@font-face {
-    font-family: LZI;
-    src: url(./fonts/Louize-Italic.otf);
-}
-
-* { box-sizing: border-box; }
-
-html, 
-body {
-    width: var(--standard);
-    height: var(--standard);
-    margin: var(--default);
-    padding: var(--default);
-    overflow-x: hidden;
-    background: var(--background);
-    cursor: var(--default-cursor);
-}
-
 :root {
     --background: #F0F2F7;
     --text: #6F8195;
@@ -53,6 +30,29 @@ body {
     --padding-lg: 7vh;
     --container: 80%;
     --standard: 100%;
+}
+
+@font-face {
+    font-family: LZR;
+    src: url(./fonts/Louize-Regular.otf);
+}
+
+@font-face {
+    font-family: LZI;
+    src: url(./fonts/Louize-Italic.otf);
+}
+
+* { box-sizing: border-box; }
+
+html, 
+body {
+    width: var(--standard);
+    height: var(--standard);
+    margin: var(--default);
+    padding: var(--default);
+    overflow-x: hidden;
+    background: var(--background);
+    cursor: var(--default-cursor);
 }
 
 ::selection {
@@ -88,9 +88,9 @@ a::after {
     content: "";
     position: absolute;
     left: var(--default);
-    bottom: var(--line-link);
     width: var(--standard);
     height: var(--line-weight);
+    bottom: var(--line-link);
     background-color: currentColor;
     transform: var(--link-before);
     transform-origin: left;
@@ -127,9 +127,11 @@ a:visited {  color: var(--text); }
 
 .collage-image {
     width: var(--standard);
-    height: auto;
+    height: var(--standard);
     overflow: hidden;
     border-radius: var(--space-sm);
+    isolation: isolate;
+
 }
 
 .collage-image img {
@@ -138,6 +140,8 @@ a:visited {  color: var(--text); }
     display: block;
     object-fit: cover;
     transition: transform var(--image-hover);
+    will-change: transform;
+    backface-visibility: hidden;
     cursor: var(--rainbow-cursor);
 }
 
