@@ -62,19 +62,19 @@ body {
 
 h1 {
     color: var(--text);
-    margin-top: var(--space-xl);
-    margin-bottom: var(--space-xs);
     font-family: var(--font-italic);
     font-weight: var(--font-weight);
     font-size: var(--space-xl);
+    margin-top: var(--space-xl);
+    margin-bottom: var(--space-xs);
 }
 
 h2 {
     color: var(--text);
-    line-height: var(--line-height);
     font-family: var(--font-display);
     font-weight: var(--font-weight);
     font-size: var(--space-md);
+    line-height: var(--line-height);
 }
 
 a {
@@ -120,18 +120,17 @@ a:visited {  color: var(--text); }
 
 .collage-row {
     display: flex;
+    flex-direction: column;
     margin-top: var(--space-md);
     gap: var(--space-xl);
-    flex-direction: column;
 }
 
 .collage-image {
     width: var(--standard);
     height: var(--standard);
-    overflow: hidden;
     border-radius: var(--space-sm);
+    overflow: hidden;
     isolation: isolate;
-
 }
 
 .collage-image img {
