@@ -1,7 +1,7 @@
 :root {
-    --background: #F0F2F7;
-    --text: #6F8195;
-    --selection: #D0D6DC;
+    --background: #E6EAF3;
+    --text: #3A475A;
+    --selection: #C1CAD7;
     --default-cursor: url(./img/default.png), default;
     --pointer-cursor: url(./img/pointer.png), default;
     --rainbow-cursor: url(./img/rainbow.png), default;
