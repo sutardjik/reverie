@@ -3,8 +3,8 @@
     --text: #3A475A;
     --selection: #C1CAD7;
     --default-cursor: url(./img/default.png), default;
-    --pointer-cursor: url(./img/pointer.png), default;
-    --rainbow-cursor: url(./img/rainbow.png), default;
+    --pointer-cursor: url(./img/pointer.png), pointer;
+    --rainbow-cursor: url(./img/rainbow.png), crosshair;
     --font-display: LZR;
     --font-italic: LZI;
     --font-weight: 100;
